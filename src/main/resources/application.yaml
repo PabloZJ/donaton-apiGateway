@@ -13,7 +13,7 @@ spring:
           use-framework-retry-filter: true
           routes:
             - id: donaciones
-              uri: http://localhost:8081
+              uri: http://ms-donaciones:8081
               predicates:
                 - Path=/api/donaciones/**
               filters:
@@ -24,7 +24,7 @@ spring:
                     methods: GET,POST,PUT,PATCH,DELETE
 
             - id: necesidades
-              uri: http://localhost:8082
+              uri: http://ms-necesidades:8082
               predicates:
                 - Path=/api/necesidades/**
               filters:
@@ -35,7 +35,7 @@ spring:
                     methods: GET,POST,PUT,PATCH,DELETE
 
             - id: logistica
-              uri: http://localhost:8083
+              uri: http://ms-logistica:8083
               predicates:
                 - Path=/api/logistica/**
               filters:
